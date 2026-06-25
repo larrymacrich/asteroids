@@ -5,9 +5,17 @@ build/
 dist/
 wheels/
 *.egg-info
+.python-version
+pyproject.toml
 
 # Virtual environments
 .venv
+uv.lock
 
 # Supresss Logging
 game_state.jsonl
+game_events.jsonl
+
+#etc
+todo
+
